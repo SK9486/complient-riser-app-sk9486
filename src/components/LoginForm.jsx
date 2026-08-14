@@ -5,6 +5,7 @@ function LoginForm() {
   return (
     <div className="place-content-center w-1/2 flex flex-col gap-10">
       <h1 className="text-4xl">Welcome Back</h1>
+      <p>Report it. Track it. Get it resolved.</p>
       <form className="flex flex-col gap-3">
         <TextField
           helperText="Please enter your register number"

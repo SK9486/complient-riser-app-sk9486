@@ -8,7 +8,6 @@ function LoginPage() {
       <div className="flex items-center justify-center">
         <img className="w-5xl" src={loginImage} alt="Login illustration" />
       </div>
-
       <LoginForm />
     </div>
   );
