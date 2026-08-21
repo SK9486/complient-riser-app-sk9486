@@ -1,5 +1,5 @@
 import React from "react";
-import AboutPage from "./AboutPage";
+import AboutPage from "./coomonPages/AboutPage";
 import SignupForm from "../components/SignupForm";
 import signUpImage from "../assets/sign-up.png";
 function SignUpPage() {
